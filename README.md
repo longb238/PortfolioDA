@@ -1,42 +1,45 @@
-﻿# Bùi Phi Long — Data Analyst (Operations & BI Analytics) | Executive Portfolio & BI Showcase
+# Bui Phi Long — Analytics Engineer & Data Analyst | Portfolio & Interactive BI Showcase
 
-**Executive Portfolio, Interactive BI Simulator & Analytical Case Studies** built with a standalone **Dark Glassmorphism** architecture (`#060607`, `#D6D7E6`, `#08CFFE`, `#9B5CFF`, `#E648B5`).
+**Executive Portfolio, Cloud Data Warehouse Case Studies & Interactive BI Showcase** built with a standalone **Dark Glassmorphism** design system (`#060607`, `#D6D7E6`, `#08CFFE`, `#9B5CFF`, `#E648B5`).
 
 ---
 
 ## 👤 Candidate Profile
 
-- **Full Name:** Bùi Phi Long (`10/09/2001`)
-- **Role:** Data Analyst (Operations & Business Intelligence Analytics)
-- **Experience:** 3 Years in Operations, Logistics & Commercial Data Analytics
-- **Location:** 225 Tran Cung, Cau Giay, Ha Noi, Vietnam
-- **Phone / Zalo:** `037.584.3765`
+- **Full Name:** Bui Phi Long (`10/09/2001`)
+- **Role:** Analytics Engineer & Data Analyst (`DA & AE`)
+- **Experience:** 3 Years in Automated ELT Pipelines, Cloud Data Warehouses (BigQuery), Kimball Star Schema & Executive Power BI Ecosystems
+- **Address:** 225 Tran Cung, Cau Giay, Ha Noi, Vietnam
+- **Phone:** `037.584.3765`
 - **Email:** [longb238@gmail.com](mailto:longb238@gmail.com)
-- **LinkedIn:** [www.linkedin.com/in/bui-phi-long-7178b1210](https://www.linkedin.com/in/bui-phi-long-7178b1210)
-- **Live Power BI Dashboard:** [app.powerbi.com/view](https://app.powerbi.com/view?r=eyJrIjoiZDhiOWE3YTMtYzMwMi00NDNiLWJiMzUtOWQxNjgyYTg2MzhkIiwidCI6IjVlOGIzMjY5LTc2Y2EtNDU3Yy04NDdmLTQ0NGUzZGI5ODZhNyIsImMiOjl9)
+- **LinkedIn:** [linkedin.com/in/bui-philong-7178b1210](https://www.linkedin.com/in/bui-philong-7178b1210/)
+- **GitHub:** [github.com/longb238](https://github.com/longb238)
+- **Live Portfolio:** [portfolioda-jet.vercel.app](https://portfolioda-jet.vercel.app)
+- **2-Page CV (PDF):** [`assets/Bui_Phi_Long_Analytics_Engineer_Data_Analyst_CV.pdf`](assets/Bui_Phi_Long_Analytics_Engineer_Data_Analyst_CV.pdf)
 
 ---
 
-## 🚀 Key Highlights & Analytical Stack
+## 🚀 Key Highlights & Architecture Impact
 
-- **Data Warehousing & Dimensional Modeling:** Google BigQuery, Kimball Star Schema (`1:N` Fact & Dimension table design, grain validation, filter propagation).
-- **SQL Analytics (Google BigQuery):** `INSERT INTO`, DDL/DML, CTEs, Multi-table Joins, `UNION ALL`, Window Functions (`SUM() OVER`, `DENSE_RANK()`), Subqueries, `CASE WHEN`, Date/Working-Day Logic.
-- **Business Intelligence & ETL:** Power BI (DAX Measures: `CALCULATE`, `DIVIDE`, `FILTER`, Time Intelligence), Power Query (Multi-source ETL, Merge/Append, Unpivot), Advanced Excel (**MOS 900/1000 — IIG Verified 2026**).
-- **Operations Domain Impact:**
-  - **6,800+ Annual Delivery Trips** managed & reconciled across **7 Warehouses** in Northern Vietnam for Key Accounts **UNIQLO (5,300+ trips)** & **MUJI (1,536+ trips)**.
-  - **>99% Service SLA Compliance** sustained across **180+ delivery staff** and **5,000+ monthly international carrier tickets** (FedEx, DHL, Evri).
+- **Vincons – Vingroup (`08/2026 – Present` | Analytics Engineer & Data Analyst):**
+  - Automated **200,000+ daily HR records** via 4 Power Query Master Workbooks + Task Scheduler and migrated to **Python (`google-cloud-bigquery` SDK, `SchemaField`, `WRITE_TRUNCATE`) → BigQuery Staging → SQL Data Marts → Power BI Scheduled Refresh**, cutting nationwide daily consolidation from **3 hours to 5 minutes** and reducing source input errors by **>90%** via Locked Validation Templates & multi-center UAT.
+- **Nippon Express Vietnam (`01/2024 – 07/2026` | Logistics Operations & Data Analyst):**
+  - Engineered multi-source ETL & Fact/Dimension models across **7 warehouses**, reconciling 3PL billing & tracking KPIs across **6,800+ annual delivery trips** (**UNIQLO 5,300+** & **MUJI 1,536+** trips, **180+ delivery staff**) while sustaining **>99% SLA**.
+- **Highlands Coffee Cloud DWH & 8-Screen BI Suite ([GitHub Repo](https://github.com/longb238/highlands-coffee-cloud-dwh-bi)):**
+  - Loaded **1,464,312 rows** (10 CSV tables) into Google BigQuery, modeled an 11-table Kimball Star Schema + `mart_store_day` pre-aggregation across **39.59B VND Net Sales** (+11.4% SSSG YoY, 26.7% Store Contribution), and quantified **>528.8M VND/quarter** profit recovery via 24 governed DAX measures.
+- **Shopee Warehouse Operations & SLA Performance Dashboard ([Live Power BI Report](https://app.powerbi.com/view?r=eyJrIjoiZDhiOWE3YTMtYzMwMi00NDNiLWJiMzUtOWQxNjgyYTg2MzhkIiwidCI6IjVlOGIzMjY5LTc2Y2EtNDU3Yy04NDdmLTQ0NGUzZGI5ODZhNyIsImMiOjl9)):**
+  - 1-to-many Kimball Star Schema & DAX bottleneck diagnostics tracking On-Time SLA %, Late Rate %, and Average Lead Time.
 
 ---
 
 ## 📂 Repository Structure
 
-| File | Description |
+| Path | Description |
 | :--- | :--- |
-| `index.html` | Primary production portfolio & interactive BI showcase (Desktop + Mobile-First responsive, Bilingual EN/VI) |
-| `test.html` | Synchronized standalone master template |
-| `profile-long-portrait.jpg` | Studio-cropped executive portrait (`760×856`) |
-| `profile-long.jpg` | High-resolution source portrait (`3024×4032`) |
-| `portrait-fallback.js` | Standalone Base64 portrait fallback ensuring zero broken images when shared offline |
-| `Bui_Phi_Long_Data_Analyst.vcf` | Smart Digital Business Card (`vCard 3.0`) for one-tap mobile contact saving on iOS & Android |
-| `portfolio-bi-dataset.json` | Structured JSON catalog of 7-warehouse operational metrics, Kimball Star Schema tables & DAX formulas |
-| `manifest.json` | Progressive Web App (PWA) mobile home-screen manifest |
+| `index.html` / `test.html` | Standalone production portfolio & multi-tab interactive BI showcase (Desktop + Mobile-First, Bilingual EN/VI) |
+| `assets/Bui_Phi_Long_Analytics_Engineer_Data_Analyst_CV.pdf` | Latest 2-page Analytics Engineer & Data Analyst CV (PDF) |
+| `assets/highlands/*.png` | 8 4K Power BI report screens (`01_home_cover.png` – `08_business_glossary.png`) + `star_schema_model.png` |
+| `profile-long-portrait.jpg` | Executive portrait (`760×856`) + `portrait-fallback.js` Base64 standalone fallback |
+| `Bui_Phi_Long_Data_Analyst.vcf` | Smart Digital Business Card (`vCard 3.0`) |
+| `portfolio-bi-dataset.json` | Structured JSON metadata & Kimball Star Schema catalog |
+| `manifest.json` | Mobile PWA home-screen configuration |

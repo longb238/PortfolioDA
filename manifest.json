@@ -1,7 +1,7 @@
 {
-  "name": "Bùi Phi Long — Data Analyst (Operations & BI Analytics)",
-  "short_name": "Long · Data & BI",
-  "description": "Executive Portfolio & Interactive BI Showcase of Bùi Phi Long — Data Analyst (SQL BigQuery, Kimball Star Schema, Power BI, DAX, MOS Excel 900/1000).",
+  "name": "Bui Phi Long — Analytics Engineer & Data Analyst",
+  "short_name": "Long · DA & AE",
+  "description": "Executive Portfolio & Interactive Cloud DWH / BI Showcase of Bui Phi Long — Analytics Engineer & Data Analyst (Python BigQuery SDK, Kimball Star Schema, Power BI DAX, Data Governance, MOS Excel 900/1000).",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#060607",
