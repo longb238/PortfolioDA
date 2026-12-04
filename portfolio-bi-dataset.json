@@ -2,7 +2,7 @@
   "analystProfile": {
     "fullName": "Bui Phi Long",
     "role": "Analytics Engineer & Data Analyst",
-    "shortBadge": "DA & AE",
+    "shortBadge": "AE & DA",
     "dateOfBirth": "2001-09-10",
     "phone": "037.584.3765",
     "email": "longb238@gmail.com",
@@ -11,7 +11,8 @@
     "github": "https://github.com/longb238",
     "portfolio": "https://portfolioda-jet.vercel.app",
     "cvPdfPath": "assets/Bui_Phi_Long_Analytics_Engineer_Data_Analyst_CV.pdf",
-    "livePowerBiReport": "https://app.powerbi.com/view?r=eyJrIjoiZDhiOWE3YTMtYzMwMi00NDNiLWJiMzUtOWQxNjgyYTg2MzhkIiwidCI6IjVlOGIzMjY5LTc2Y2EtNDU3Yy04NDdmLTQ0NGUzZGI5ODZhNyIsImMiOjl9",
+    "livePowerBiReport": "https://app.powerbi.com/view?r=eyJrIjoiYmVmYmJmMWQtZGUxNS00M2ZjLWI3ZTMtNWY3NmExMjhhNjMwIiwidCI6IjVlOGIzMjY5LTc2Y2EtNDU3Yy04NDdmLTQ0NGUzZGI5ODZhNyIsImMiOjl9",
+    "shopeeLivePowerBiReport": "https://app.powerbi.com/view?r=eyJrIjoiZDhiOWE3YTMtYzMwMi00NDNiLWJiMzUtOWQxNjgyYTg2MzhkIiwidCI6IjVlOGIzMjY5LTc2Y2EtNDU3Yy04NDdmLTQ0NGUzZGI5ODZhNyIsImMiOjl9",
     "highlandsGithubRepo": "https://github.com/longb238/highlands-coffee-cloud-dwh-bi",
     "portraitFile": "profile-long-portrait.jpg",
     "experienceYears": 3,
@@ -34,6 +35,7 @@
   },
   "highlandsCloudDwhSuite": {
     "repository": "https://github.com/longb238/highlands-coffee-cloud-dwh-bi",
+    "livePowerBiReport": "https://app.powerbi.com/view?r=eyJrIjoiYmVmYmJmMWQtZGUxNS00M2ZjLWI3ZTMtNWY3NmExMjhhNjMwIiwidCI6IjVlOGIzMjY5LTc2Y2EtNDU3Yy04NDdmLTQ0NGUzZGI5ODZhNyIsImMiOjl9",
     "totalRowsLoaded": 1464312,
     "csvTables": 10,
     "totalOrders": 549390,

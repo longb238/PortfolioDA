@@ -7,9 +7,10 @@ TITLE:Analytics Engineer & Data Analyst (Python · BigQuery SQL · Kimball Star 
 TEL;TYPE=CELL,VOICE,MSG:+84375843765
 EMAIL;TYPE=INTERNET,PREF:longb238@gmail.com
 URL;TYPE=PORTFOLIO:https://portfolioda-jet.vercel.app
+URL;TYPE=WORK:https://app.powerbi.com/view?r=eyJrIjoiYmVmYmJmMWQtZGUxNS00M2ZjLWI3ZTMtNWY3NmExMjhhNjMwIiwidCI6IjVlOGIzMjY5LTc2Y2EtNDU3Yy04NDdmLTQ0NGUzZGI5ODZhNyIsImMiOjl9
 URL;TYPE=GITHUB:https://github.com/longb238
 URL;TYPE=LINKEDIN:https://www.linkedin.com/in/bui-philong-7178b1210/
-URL;TYPE=WORK:https://app.powerbi.com/view?r=eyJrIjoiZDhiOWE3YTMtYzMwMi00NDNiLWJiMzUtOWQxNjgyYTg2MzhkIiwidCI6IjVlOGIzMjY5LTc2Y2EtNDU3Yy04NDdmLTQ0NGUzZGI5ODZhNyIsImMiOjl9
+URL;TYPE=SHOPEE_BI:https://app.powerbi.com/view?r=eyJrIjoiZDhiOWE3YTMtYzMwMi00NDNiLWJiMzUtOWQxNjgyYTg2MzhkIiwidCI6IjVlOGIzMjY5LTc2Y2EtNDU3Yy04NDdmLTQ0NGUzZGI5ODZhNyIsImMiOjl9
 ADR;TYPE=HOME:;;225 Tran Cung, Cau Giay;Ha Noi;;100000;Vietnam
 BDAY:2001-09-10
 NOTE:Analytics Engineer & Data Analyst with 3 years of experience building automated ELT pipelines (Python, google-cloud-bigquery SDK), Cloud Data Warehouses, Kimball Star Schema Data Marts, and auto-refreshed Power BI (DAX) suites across Vincons – Vingroup (200,000+ daily HR records, 3h -> 5m) and Nippon Express (7 warehouses, 6,800+ annual trips, >99% SLA). MOS Excel 900/1000, IELTS 7.0.
