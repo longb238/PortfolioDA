@@ -22,7 +22,7 @@
 
 ## 🚀 Key Highlights & Architecture Impact
 
-- **Vincons – Vingroup (`08/2026 – Present` | Analytics Engineer & Data Analyst):**
+- **Vincons – Vingroup (`08/2026 – 01/2027` | Analytics Engineer & Data Analyst):**
   - Automated **200,000+ daily HR records** via 4 Power Query Master Workbooks + Task Scheduler and migrated to **Python (`google-cloud-bigquery` SDK, `SchemaField`, `WRITE_TRUNCATE`) → BigQuery Staging → SQL Data Marts → Power BI Scheduled Refresh**, cutting nationwide daily consolidation from **3 hours to 5 minutes** and reducing source input errors by **>90%** via Locked Validation Templates & multi-center UAT.
 - **Nippon Express Vietnam (`01/2024 – 07/2026` | Logistics Operations & Data Analyst):**
   - Engineered multi-source ETL & Fact/Dimension models across **7 warehouses**, reconciling 3PL billing & tracking KPIs across **6,800+ annual delivery trips** (**UNIQLO 5,300+** & **MUJI 1,536+** trips, **180+ delivery staff**) while sustaining **>99% SLA**.

@@ -1531,17 +1531,21 @@
     }
 
     .exec-smart-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-      margin-top: 4px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin-top: 6px;
+      width: 100%;
     }
 
     .exec-action-btn {
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 5px;
-      padding: 6px 11px;
+      width: 100%;
+      min-width: 0;
+      padding: 7px 10px;
       border-radius: 999px;
       font-family: inherit;
       font-size: 0.73rem;
@@ -1646,24 +1650,91 @@
       display: none;
     }
 
-    /* Enhanced Smartphone & Tablet Responsive Breakpoints */
-    @media (max-width: 980px) {
-      .flow-card-wrapper {
-        align-items: center;
+    /* Cross-Device Overflow Protection (Grid/Flex min-width: 0) */
+    .hero-copy,
+    .flow-card-wrapper,
+    .exec-profile-card,
+    .flow-card,
+    .glass-card,
+    .contact-strip,
+    .contact-item,
+    .project-link-bar,
+    .hc-explorer-shell,
+    .vc-arch-shell,
+    .hc-stage-card,
+    .hc-inspector-card,
+    .vc-layer-card,
+    .sql-query-block,
+    .hc-dax-box {
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    /* Small Laptop Optimization (1181px – 1380px: 13"-14" Laptops & Windows 125% DPI) */
+    @media (max-width: 1380px) {
+      header.navbar {
+        padding: 14px clamp(16px, 2.6vw, 36px);
+        gap: 12px;
       }
-      .exec-profile-card {
-        text-align: left;
+      main {
+        padding: 0 clamp(16px, 3vw, 40px) 84px;
+      }
+      .brand {
+        font-size: 0.94rem;
+        gap: 7px;
+      }
+      .brand-dash {
+        width: 7px;
+      }
+      .nav-links {
+        gap: 9px;
+        font-size: 0.8rem;
+      }
+      .nav-actions {
+        gap: 8px;
+        flex-shrink: 0;
+      }
+      .nav-cv-pill,
+      .lang-switch-btn {
+        padding: 6px 11px;
+        font-size: 0.77rem;
+      }
+      .nav-cta {
+        padding: 7px 14px;
+        font-size: 0.8rem;
       }
     }
 
-    @media (max-width: 860px) {
+    /* Compact 2-Column Hero for Medium/Small Laptops (1081px – 1280px) */
+    @media (max-width: 1280px) {
+      .hero-section {
+        grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+        gap: 28px;
+        padding: 36px 0 52px;
+      }
+      .exec-profile-card {
+        grid-template-columns: 156px minmax(0, 1fr);
+        gap: 16px;
+        padding: 18px 20px;
+      }
+      .exec-portrait-frame {
+        width: 156px;
+        height: 184px;
+      }
+      .flow-card {
+        padding: 22px 20px 26px;
+      }
+    }
+
+    /* Pill-Scroll Navigation & 2-Column Contact Strip for Compact Laptops / iPad (<= 1180px) */
+    @media (max-width: 1180px) {
       header.navbar {
         flex-wrap: wrap;
         gap: 10px 12px;
-        padding: 12px 16px;
+        padding: 12px clamp(16px, 3vw, 28px);
       }
       .brand {
-        font-size: 0.92rem;
+        font-size: 0.94rem;
         order: 1;
       }
       .nav-actions {
@@ -1675,7 +1746,8 @@
         padding: 7px 13px;
         font-size: 0.78rem;
       }
-      .lang-switch-btn {
+      .lang-switch-btn,
+      .nav-cv-pill {
         padding: 6px 11px;
         font-size: 0.76rem;
       }
@@ -1685,10 +1757,10 @@
         overflow-x: auto;
         -webkit-overflow-scrolling: touch;
         scrollbar-width: none;
-        padding: 6px 2px 2px;
+        padding: 7px 2px 2px;
         border-top: 1px solid rgba(255, 255, 255, 0.08);
         justify-content: flex-start;
-        gap: 10px;
+        gap: 8px;
         font-size: 0.8rem;
       }
       .nav-links::-webkit-scrollbar {
@@ -1697,7 +1769,7 @@
       .nav-links a {
         background: rgba(59, 61, 65, 0.45);
         border: 1px solid rgba(255, 255, 255, 0.12);
-        padding: 5px 11px;
+        padding: 5px 12px;
         border-radius: 999px;
         flex-shrink: 0;
       }
@@ -1707,6 +1779,73 @@
       .contact-strip {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
+    }
+
+    /* Stacked 1-Column Hero & Showcase Grids at <= 1080px (150% DPI Laptops & Tablets) */
+    @media (max-width: 1080px) {
+      .hero-section {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        text-align: center;
+        min-height: auto;
+      }
+      .hero-copy {
+        align-items: center;
+        max-width: 760px;
+        width: 100%;
+        margin: 0 auto;
+      }
+      .hero-sub,
+      .hero-badge,
+      .contact-strip {
+        text-align: left;
+        width: 100%;
+      }
+      .hero-skill-pills,
+      .hero-buttons {
+        justify-content: center;
+      }
+      .flow-card-wrapper {
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+      }
+      .exec-profile-card,
+      .flow-card {
+        max-width: 680px;
+        width: 100%;
+        margin: 0 auto;
+        text-align: left;
+      }
+      .exec-profile-card {
+        grid-template-columns: 176px minmax(0, 1fr);
+        gap: 20px;
+        padding: 20px 22px;
+      }
+      .exec-portrait-frame {
+        width: 176px;
+        height: 206px;
+      }
+      .hc-viewer-grid,
+      .vc-inspector-grid {
+        grid-template-columns: 1fr;
+      }
+      .vc-layers-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    /* Enhanced Smartphone & Tablet Responsive Breakpoints */
+    @media (max-width: 980px) {
+      .flow-card-wrapper {
+        align-items: center;
+      }
+      .exec-profile-card {
+        text-align: left;
+      }
+    }
+
+    @media (max-width: 860px) {
       .sim-controls-grid {
         grid-template-columns: 1fr;
       }
@@ -1717,7 +1856,10 @@
 
     @media (max-width: 640px) {
       main {
-        padding: 0 16px 96px;
+        padding: 0 16px calc(108px + env(safe-area-inset-bottom, 0px));
+      }
+      footer {
+        padding-bottom: 14px;
       }
       .hero-section {
         padding: 24px 0 36px;
@@ -2386,16 +2528,70 @@
       }
       .hc-explorer-shell,
       .vc-arch-shell {
-        padding: 18px 16px;
+        padding: 18px 14px;
+      }
+      .showcase-tabs-bar {
+        padding: 6px;
+        gap: 8px;
       }
       .showcase-tab-btn {
         flex: 1 1 100%;
-        font-size: 0.8rem;
+        font-size: 0.79rem;
         padding: 10px 12px;
+        flex-wrap: wrap;
+        line-height: 1.35;
+      }
+      .hc-screen-strip {
+        max-width: 100%;
+        -webkit-overflow-scrolling: touch;
+        gap: 6px;
+      }
+      .hc-screen-btn {
+        padding: 6px 11px;
+        font-size: 0.74rem;
+      }
+      .hc-stage-controls {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .hc-nav-group {
+        justify-content: space-between;
+        width: 100%;
       }
       .nav-cv-pill {
         padding: 6px 10px;
         font-size: 0.75rem;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .brand {
+        font-size: 0.84rem;
+        gap: 5px;
+      }
+      .brand-dash {
+        display: none;
+      }
+      .nav-actions {
+        gap: 5px;
+      }
+      .nav-cv-pill,
+      .lang-switch-btn,
+      .nav-cta {
+        padding: 5px 9px;
+        font-size: 0.72rem;
+      }
+      .exec-smart-actions {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 6px;
+      }
+      .exec-action-btn {
+        font-size: 0.69rem;
+        padding: 7px 6px;
+      }
+      .dock-item {
+        font-size: 0.62rem;
+        padding: 5px 2px;
       }
     }
   </style>
@@ -2787,7 +2983,7 @@
           <h3 class="card-title" data-en="VINCONS CONSTRUCTION DEVELOPMENT AND INVESTMENT JSC (VINGROUP)" data-vi="CÔNG TY CP ĐẦU TƯ VÀ PHÁT TRIỂN XÂY DỰNG VINCONS (VINGROUP)">VINCONS CONSTRUCTION DEVELOPMENT AND INVESTMENT JSC (VINGROUP)</h3>
           <div class="card-subtitle">
             <span data-en="Analytics Engineer &amp; Data Analyst (Workforce Data Pipeline, BI Automation &amp; Governance)" data-vi="Analytics Engineer &amp; Data Analyst (Pipeline Dữ liệu Nhân sự, Tự động hóa BI &amp; Quản trị Dữ liệu)">Analytics Engineer &amp; Data Analyst (Workforce Data Pipeline, BI Automation &amp; Governance)</span>
-            <span class="date-pill" data-en="08/2026 – Present" data-vi="08/2026 – Hiện tại">08/2026 – Present</span>
+            <span class="date-pill" data-en="08/2026 – 01/2027" data-vi="08/2026 – 01/2027">08/2026 – 01/2027</span>
           </div>
 
           <ul class="cv-list">
@@ -4657,12 +4853,13 @@ ORDER BY Department, Salary_Rank;</pre>
 
       function lockCardDimensions() {
         try {
-          const allCards = document.querySelectorAll('.glass-card:not(.no-height-lock), .flow-card');
+          const allCards = document.querySelectorAll('.glass-card, .flow-card');
           if (!allCards || !allCards.length) return;
           allCards.forEach(c => { if (c && c.style) c.style.minHeight = ''; });
-          if (window.innerWidth <= 680) return;
+          if (window.innerWidth <= 1080) return;
 
-          const visibleCards = Array.from(allCards).filter(c => c && c.offsetParent !== null);
+          const lockableCards = document.querySelectorAll('.glass-card:not(.no-height-lock), .flow-card');
+          const visibleCards = Array.from(lockableCards).filter(c => c && c.offsetParent !== null);
           if (!visibleCards.length) return;
 
           const i18nNodes = document.querySelectorAll('[data-en][data-vi]');
@@ -4750,10 +4947,12 @@ ORDER BY Department, Salary_Rank;</pre>
         }
 
         let resizeTimer = null;
-        window.addEventListener('resize', () => {
+        const handleViewportChange = () => {
           if (resizeTimer) clearTimeout(resizeTimer);
           resizeTimer = setTimeout(lockCardDimensions, 150);
-        });
+        };
+        window.addEventListener('resize', handleViewportChange);
+        window.addEventListener('orientationchange', handleViewportChange);
 
         const langBtn = document.getElementById('lang-toggle');
         if (langBtn) {
